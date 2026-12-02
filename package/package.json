@@ -1,0 +1,13 @@
+{
+  "name" : "cnam.fr.template",
+  "type" : "fhir.template",
+  "license" : "CC0-1.0",
+  "description" : "Template FHIR IG Mon espace santé (CNAM)",
+  "author" : "https://www.monespacesante.fr",
+  "canonical" : "https://ansforge.github.io/interop-cnam-ig-style",
+  "base" : "fhir2.base.template",
+  "dependencies" : {
+    "fhir2.base.template" : "current"
+  },
+  "version" : "0.1.0"
+}

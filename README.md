@@ -1,43 +1,26 @@
-[A MODIFIER : remplacer avec votre logo s'il ne s'agit pas d'un projet CI-SIS]
+# interop-cnam-ig-style
 
-![Logo_LEF_CI-SIS](https://user-images.githubusercontent.com/48218773/227532484-eff82649-4e42-49c6-966a-dc3ea78cf59c.png)
+Ce répertoire GitHub fixe la charte graphique des Implementation Guides Mon espace santé (CNAM).
+Il ne s'utilise pas tel quel : sa modification doit être faite par des experts FHIR.
 
-[A MODIFIER : adapter au lien du projet]
+Il est dérivé de [interop-IG-style](https://github.com/ansforge/interop-IG-style), dont le contenu spécifique ANS
+(logos ANS et ministère, adresse, contact, liens) a été retiré. Seuls le logo et les couleurs de
+[Mon espace santé](https://editeurs.monespacesante.fr/) ont été ajoutés.
 
-[![Workflow Init](https://github.com/ansforge/IG-fhir-partage-de-documents-de-sante/actions/workflows/fhir-workflows.yml/badge.svg)](https://github.com/ansforge/IG-fhir-partage-de-documents-de-sante/actions/workflows/fhir-workflows.yml)
+## Charte appliquée
 
-Cet exemple d'Implementation Guide (IG) très simplifié sert de base pour le développement de nouveaux guides d'implémentation. La démarche d'élaboration d'un nouvel IG est expliquée dans le [wiki de ce repo](https://github.com/ansforge/IG-modele/wiki).
-Le README ci-dessous constitue un template à adapter et compléter pour chaque projet.
+| Élément | Valeur |
+|---|---|
+| Logo | `content/assets/images/logo-mes.svg` |
+| Couleur primaire | `#0c419a` |
+| Variante primaire | `#1058d1` |
+| Couleur secondaire | `#d81e7e` |
+| Texte (titres / corps) | `#262939` / `#495574` |
 
-# Contexte
+Les feuilles de style sont `content/assets/css/style-mes.css` et `style-add-mes.css`.
 
-## Contexte métier du projet
+# Acronymes
+FIG: FHIR Implementation Guide
 
-[A COMPLETER : doit contenir la description fonctionnelle du projet destinée à un profil non technique]
-
-## Contexte technique du projet
-
-[A COMPLETER : doit expliquer brièvement quelles ressources / profils sont utilisés, exemple implémentation où IG est utilisé]
-
-# CI/CD
-
-Les workflows associés à ce repository (.github/workflows) permettent :
-
-* D'executer Sushi pour vérifier la grammaire
-* De faire les tests avec le validator_cli
-* De publier les pages : https://ansforge.github.io/{nom du repo}/{nom de la branche}/ig
-
-# Notes
-
-Ce repo "IG-modele" a été créé à partir du repo [sample-ig](https://github.com/FHIR/sample-ig) de l'organisation GitHub FHIR.
-
-[A COMPLETER: notes supplémentaires pour le lecteur de la spec]
-Un commentaire ? Une remarque ? Utilisez les GitHub [issues](https://docs.github.com/fr/issues) pour indiquer vos propositions d'amélioration et de correction.
-
-## Acronymes
-
-* IG : Implementation Guide
-* FHIR : Fast Healthcare Interoperability Resources
-* HL7 : Health Level Seven
-
-[A COMPLETER : acronymes utilisés dans le cadre de ce projet]
+# About
+Cette page a été générée à partir de https://github.com/HL7/ig-template-base

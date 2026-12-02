@@ -1,0 +1,15 @@
+{
+  "package-id" : "cnam.fr.template",
+  "title" : "Base template for Mon espace santé IGs",
+  "canonical" : "https://ansforge.github.io/interop-cnam-ig-style",
+  "introduction" : "Template de base pour les IGs Mon espace santé (CNAM)",
+  "list" : [
+    {
+      "version" : "current",
+      "desc" : "Continuous Integration Build (latest in version control)",
+      "path" : "https://ansforge.github.io/interop-cnam-ig-style/main/ig",
+      "status" : "ci-build",
+      "current" : true
+    }
+  ]
+}

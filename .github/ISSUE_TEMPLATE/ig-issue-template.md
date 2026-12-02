@@ -1,16 +1,16 @@
 ---
 name: IG issue template
-about: Issue template for ANS Implementation Guide
+about: Issue template for Implementation Guide
 title: ''
 labels: ''
 assignees: ''
 
 ---
 
-## Description du problème
+# Description du problème
 
 
-## Fichier•s concerné•s
+# Fichier•s concerné•s
 
 
-## Solution proposée
+# Solution proposée
