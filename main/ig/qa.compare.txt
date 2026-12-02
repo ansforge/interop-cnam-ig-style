@@ -1,0 +1,3 @@
+url = https://ansforge.github.io/interop-cnam-ig-style
+package-id = cnam.fr.template
+ig-ver = 0.1.0
